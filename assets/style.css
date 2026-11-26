@@ -117,3 +117,10 @@ footer { border-top: 1px solid var(--line); padding: 32px 0; color: var(--muted)
   .brand img { width: 28px; height: 28px; }
   nav.menu { gap: 10px; flex-wrap: nowrap; font-size: 13px; }
 }
+.apoyar { text-align: center; }
+.apoyar .sub { max-width: 640px; margin-left: auto; margin-right: auto; }
+.apoyar .btns { justify-content: center; }
+@media (max-width: 480px) {
+  .brand span, .brand { font-size: 0; gap: 0; }
+  nav.menu { gap: 9px; font-size: 13px; }
+}
