@@ -137,3 +137,33 @@ footer { border-top: 1px solid var(--line); padding: 32px 0; color: var(--muted)
 .distro.destacada { background: radial-gradient(circle at 15% 0%, rgba(255, 43, 214, .08), transparent 45%), var(--bg); }
 .insignias { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 4px 0 14px; }
 .insignias img { height: 40px; width: auto; }
+
+/* Páginas de cada distro */
+.distro.pagina { border-top: 0; padding-top: 40px; }
+.volver { margin: 0 0 18px; }
+.volver a { color: var(--muted); text-decoration: none; font-weight: 500; }
+.volver a:hover { color: var(--cyan); }
+/* ===== maospix.org/servicios ===== */
+.hero.serv { text-align: left; padding: 72px 0; }
+.hero.serv .wrap { display: grid; gap: 32px; grid-template-columns: 1.4fr 1fr; align-items: center; }
+@media (max-width: 860px) { .hero.serv .wrap { grid-template-columns: 1fr; } .hero.serv img.logo { order: -1; width: 180px; } }
+.hero.serv h1 { font: 700 clamp(32px, 5vw, 50px)/1.1 "Montserrat", sans-serif; letter-spacing: 0; margin: 0;
+  background: none; color: var(--text); }
+.hero.serv h1 span { color: var(--cyan); }
+.hero.serv p.intro { margin: 20px 0 0; max-width: 560px; }
+.hero.serv img.logo { margin: 0 auto; }
+.servicio { border-top: 3px solid var(--cyan); }
+.servicio:nth-child(2) { border-top-color: var(--magenta); }
+.servicio:nth-child(3) { border-top-color: var(--red); }
+.servicio:nth-child(4) { border-top-color: #7ee0a8; }
+.card.servicio:hover { transform: none; box-shadow: none; border-color: var(--line); }
+.servicio ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
+.pasos { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); counter-reset: paso; }
+.paso { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.paso b { display: block; font: 700 18px "Montserrat", sans-serif; margin-bottom: 6px; }
+.paso b::before { counter-increment: paso; content: counter(paso); display: inline-grid; place-items: center;
+  width: 30px; height: 30px; margin-right: 10px; border-radius: 50%; background: var(--magenta); color: #05060c; font-size: 15px; }
+.paso p { margin: 0; color: var(--muted); }
+.zona { text-align: center; }
+.zona .btns { justify-content: center; }
+.btn.whatsapp { background: #25d366; color: #05060c; border: 0; font-size: 17px; }
