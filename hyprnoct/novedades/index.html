@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novedades de MAOSPIX-ROCK-HYPRNOCT · MAOSPIX</title>
+  <meta name="description" content="Cambios de cada versión de MAOSPIX-ROCK-HYPRNOCT.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MAOSPIX">
+  <meta property="og:title" content="Novedades de MAOSPIX-ROCK-HYPRNOCT">
+  <meta property="og:description" content="Cambios de cada versión de MAOSPIX-ROCK-HYPRNOCT.">
+  <meta property="og:image" content="https://maospix.org/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://maospix.org/en/hyprnoct/novedades/">
+  <link rel="alternate" hreflang="es" href="https://maospix.org/hyprnoct/novedades/">
+  <link rel="icon" href="../../assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/img/logo.webp" alt="">MAOSPIX</a>
+    <nav class="menu">
+      <a href="../../hyprnoct/">Hyprland</a>
+      <a href="../../kde/">KDE</a>
+      <a href="../../niri/">Niri</a>
+      <a href="../../cosmic/">COSMIC</a>
+      <a href="../../xfce/">XFCE</a>
+      <a href="../../servicios/">Servicios</a>
+      <a href="../../#apoyar">Apoyar</a>
+      <a href="../../en/hyprnoct/novedades/" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="doc">
+  <div class="wrap">
+    <p class="volver"><a href="../">← MAOSPIX-ROCK-HYPRNOCT</a></p>
+    <h1>Novedades</h1>
+    <p class="lead">Los cambios de cada versión de MAOSPIX-ROCK-HYPRNOCT.</p>
+
+    <article class="version" id="v2026-12-12">
+      <h2>2026.12.12 · Primera versión pública</h2>
+      <p class="fecha">Publicada el 12 de diciembre de 2026 · <a href="https://sourceforge.net/projects/maospix-rock-hyprnoct/files/latest/download">Descargar ISO (3,4 GB)</a> · <a href="../docs/">Documentación</a></p>
+      <p>La primera MAOSPIX-ROCK: Arch Linux con Hyprland y el shell Noctalia, todo configurado, con un instalador propio que funciona sin internet.</p>
+      <h3>Lo principal</h3>
+      <ul>
+        <li><b>Instalador propio</b> en la terminal (gum + archinstall), guiado en 7 pasos y en español. Funciona <b>sin internet</b>: la ISO trae un repositorio con todos los paquetes de la instalación.</li>
+        <li>Arranque con <b>Limine</b> (recomendado) o <b>GRUB</b>, en equipos <b>UEFI y BIOS/Legacy</b>. Probada en hardware real y en VirtualBox.</li>
+        <li>Sistema en <b>Btrfs</b> con subvolúmenes, compresión e instantáneas con <b>Snapper</b>; swap en zram.</li>
+        <li><b>Hyprland + Noctalia</b>: barra, dock, panel de control, notificaciones, reloj y clima en el escritorio.</li>
+        <li><b>Menú MaosPix</b> (<kbd>SUPER</kbd> + <kbd>ALT</kbd> + <kbd>Espacio</kbd>) para temas, fondos, apps, capturas, utilidades y ajustes; <kbd>Esc</kbd> vuelve atrás.</li>
+        <li><b>Catálogo "Instalar apps"</b> con programas de los repositorios de Arch y de AUR (yay), sin preguntas a mitad de la instalación. Flatpak con Flathub configurado y la tienda <b>Bazaar</b>.</li>
+        <li><b>Temas</b>: MaosPix, Paraguay, Itauguá y los temas de la comunidad de Omarchy, con fondos, colores e íconos.</li>
+        <li><b>Brave Origin</b> como navegador (bloquea anuncios, sin cripto ni IA).</li>
+        <li>Identidad MAOSPIX-ROCK en el arranque (Limine/GRUB y Plymouth), el acceso (SDDM) y el escritorio.</li>
+        <li><kbd>SUPER</kbd> + <kbd>Esc</kbd> abre el menú de apagado; botón en la barra para mostrar u ocultar el dock.</li>
+      </ul>
+      <h3>Componentes</h3>
+      <table class="componentes"><tbody>
+        <tr><td>Linux</td><td>7.3.8</td></tr><tr><td>Hyprland</td><td>0.57.2</td></tr><tr><td>Noctalia</td><td>5.7.0</td></tr>
+        <tr><td>Mesa</td><td>26.3.1</td></tr><tr><td>systemd</td><td>262.2</td></tr><tr><td>PipeWire</td><td>1.6.12</td></tr>
+        <tr><td>Limine / GRUB</td><td>12.11.3 / 2.16</td></tr><tr><td>SDDM</td><td>0.21.0</td></tr><tr><td>Dolphin</td><td>26.12.0</td></tr>
+        <tr><td>kitty</td><td>0.51.1</td></tr><tr><td>Brave Origin</td><td>1.101.63</td></tr><tr><td>Flatpak</td><td>1.18.6</td></tr>
+      </tbody></table>
+      <div class="sha"><b>SHA-256</b> maospix-rock-hyprnoct-2026.12.12-2122-x86_64.iso<br>2f066d161f627db3a2d1d43656725fbbdd7e78ca1bff7f81ee7eef59ac08308e</div>
+    </article>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    MAOSPIX Project · maospy / maospytek · Paraguay ·
+    <a href="https://github.com/maospy?tab=repositories">github.com/maospy</a> ·
+    <a href="mailto:maospix.linux@gmail.com">maospix.linux@gmail.com</a><br>
+    No afiliado a Arch Linux, Debian, Hyprland, Noctalia, KDE, Niri ni System76.
+  </div>
+</footer>
+
+</body>
+</html>

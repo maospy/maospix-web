@@ -184,3 +184,33 @@ footer { border-top: 1px solid var(--line); padding: 32px 0; color: var(--muted)
 .visor-sig { right: 10px; top: 50%; transform: translateY(-50%); }
 .visor-texto { position: absolute; bottom: 14px; left: 0; right: 0; margin: 0; text-align: center; color: var(--muted); }
 @media (max-width: 600px) { .visor { padding: 56px 8px; } .visor-ant, .visor-sig { top: auto; bottom: 8px; transform: none; } }
+
+/* Documentación y Novedades */
+.doc { padding-top: 40px; }
+.doc .wrap { max-width: 860px; }
+.doc h1 { font: 700 clamp(32px, 5vw, 44px)/1.1 "Montserrat", sans-serif; margin: 0 0 10px; }
+.doc .lead { color: var(--muted); font-size: 18px; margin: 0 0 24px; }
+.doc h2 { font: 700 24px "Montserrat", sans-serif; margin: 44px 0 12px; scroll-margin-top: 80px;
+  padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.doc h3 { font: 700 18px "Montserrat", sans-serif; margin: 26px 0 8px; color: var(--cyan); }
+.doc li { margin: 6px 0; }
+.doc li::marker { color: var(--magenta); }
+.indice { display: flex; flex-wrap: wrap; gap: 8px; }
+.indice a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 99px; color: var(--muted);
+  text-decoration: none; font-size: 14px; }
+.indice a:hover { color: var(--cyan); border-color: var(--cyan); }
+.doc pre { background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+  overflow-x: auto; font: 14px/1.5 ui-monospace, "JetBrains Mono", monospace; }
+.doc code { font-family: ui-monospace, "JetBrains Mono", monospace; color: var(--cyan); }
+.doc pre code { color: var(--text); }
+kbd { display: inline-block; padding: 1px 7px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px;
+  background: var(--card); font: 600 13px/1.5 ui-monospace, monospace; color: var(--text); white-space: nowrap; }
+.doc table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+.doc td, .doc th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.doc th { color: var(--muted); font-weight: 600; }
+.doc .scroll { overflow-x: auto; }
+.doc .componentes { max-width: 420px; }
+.doc .componentes td:last-child { color: var(--cyan); font-family: ui-monospace, monospace; }
+.pasos-doc li { padding-left: 4px; }
+.version .fecha { color: var(--muted); margin-top: -4px; }
+.version h2 { color: var(--text); }

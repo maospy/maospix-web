@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentación de MAOSPIX-ROCK-HYPRNOCT · MAOSPIX</title>
+  <meta name="description" content="Cómo descargar, grabar e instalar MAOSPIX-ROCK-HYPRNOCT, primeros pasos y atajos de teclado.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MAOSPIX">
+  <meta property="og:title" content="Documentación de MAOSPIX-ROCK-HYPRNOCT">
+  <meta property="og:description" content="Cómo descargar, grabar e instalar MAOSPIX-ROCK-HYPRNOCT, primeros pasos y atajos de teclado.">
+  <meta property="og:image" content="https://maospix.org/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://maospix.org/en/hyprnoct/docs/">
+  <link rel="alternate" hreflang="es" href="https://maospix.org/hyprnoct/docs/">
+  <link rel="icon" href="../../assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/img/logo.webp" alt="">MAOSPIX</a>
+    <nav class="menu">
+      <a href="../../hyprnoct/">Hyprland</a>
+      <a href="../../kde/">KDE</a>
+      <a href="../../niri/">Niri</a>
+      <a href="../../cosmic/">COSMIC</a>
+      <a href="../../xfce/">XFCE</a>
+      <a href="../../servicios/">Servicios</a>
+      <a href="../../#apoyar">Apoyar</a>
+      <a href="../../en/hyprnoct/docs/" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="doc">
+  <div class="wrap">
+    <p class="volver"><a href="../">← MAOSPIX-ROCK-HYPRNOCT</a></p>
+    <h1>Documentación</h1>
+    <p class="lead">Cómo descargar, grabar e instalar MAOSPIX-ROCK-HYPRNOCT, y cómo dar los primeros pasos. Versión 2026.12.12.</p>
+    <nav class="indice"><a href="#requisitos">Requisitos</a><a href="#descargar">Descargar</a><a href="#grabar">Grabar el USB</a><a href="#arrancar">Arrancar</a><a href="#instalar">Instalar</a><a href="#primeros-pasos">Primeros pasos</a><a href="#atajos">Atajos</a><a href="#ayuda">Ayuda</a></nav>
+
+    <h2 id="requisitos">Requisitos</h2>
+    <ul>
+      <li>Una PC o laptop de 64 bits (x86_64), con UEFI o BIOS/Legacy.</li>
+      <li>Un pendrive de 8 GB o más (la ISO pesa 3,4 GB).</li>
+      <li>Un disco entero para MaosPix: <b>la instalación borra todo el disco que elijas</b>. Hacé una copia de tus archivos antes.</li>
+      <li>Internet <b>no</b> hace falta para instalar: la ISO trae todos los paquetes.</li>
+    </ul>
+
+    <h2 id="descargar">1. Descargar y comprobar la ISO</h2>
+    <p>Descargá la ISO desde <a href="https://sourceforge.net/projects/maospix-rock-hyprnoct/files/latest/download">SourceForge</a>. Para comprobar que llegó bien, calculá su suma SHA-256 y compará con la oficial:</p>
+    <div class="sha"><b>SHA-256</b> maospix-rock-hyprnoct-2026.12.12-2122-x86_64.iso<br>2f066d161f627db3a2d1d43656725fbbdd7e78ca1bff7f81ee7eef59ac08308e</div>
+    <p>En Linux:</p>
+    <pre><code>sha256sum maospix-rock-hyprnoct-2026.12.12-2122-x86_64.iso</code></pre>
+    <p>En Windows (PowerShell):</p>
+    <pre><code>certutil -hashfile maospix-rock-hyprnoct-2026.12.12-2122-x86_64.iso SHA256</code></pre>
+
+    <h2 id="grabar">2. Grabar el pendrive</h2>
+    <ul>
+      <li><b>Ventoy</b> (recomendado): instalalo una vez en el pendrive y después solo copiá la ISO adentro, como un archivo más.</li>
+      <li><b>Balena Etcher</b> (Windows, macOS, Linux): elegí la ISO, el pendrive y "Flash".</li>
+      <li><b>Rufus</b> (Windows): si pregunta el modo, elegí <b>modo DD</b>.</li>
+      <li><b>Terminal de Linux</b> (cambiá <code>/dev/sdX</code> por tu pendrive; todo lo que tenga se borra):</li>
+    </ul>
+    <pre><code>sudo dd if=maospix-rock-hyprnoct-2026.12.12-2122-x86_64.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
+
+    <h2 id="arrancar">3. Arrancar desde el pendrive</h2>
+    <p>Conectá el pendrive, encendé la PC y abrí el menú de arranque (suele ser <kbd>F12</kbd>, <kbd>F11</kbd>, <kbd>F8</kbd> o <kbd>Esc</kbd>, según la marca). Elegí el pendrive. Si tu equipo tiene <b>Secure Boot</b> activado, desactivalo en la configuración del UEFI.</p>
+    <p>Al arrancar, el <b>instalador se abre solo</b>.</p>
+    <p><b>En VirtualBox:</b> activá EFI, usá el controlador gráfico <b>VMSVGA</b> sin aceleración 3D y dale al menos 4 GB de RAM y 30 GB de disco. La pantalla arranca a 1024×768; para más resolución, con la máquina apagada, en Windows:</p>
+    <pre><code>"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" setextradata "NOMBRE-DE-LA-VM" VBoxInternal2/EfiGraphicsResolution 1920x1080</code></pre>
+
+    <h2 id="instalar">4. Instalar</h2>
+    <p>El instalador funciona en la terminal: se maneja con las flechas, <kbd>Enter</kbd> para elegir y <kbd>Esc</kbd> para salir. Son 7 pasos:</p>
+    <ol class="pasos-doc">
+      <li><b>Idioma y teclado</b> del sistema (por defecto, español y teclado latinoamericano).</li>
+      <li><b>Zona horaria.</b></li>
+      <li><b>Red</b> (opcional): Wi-Fi o cable. Se puede seguir sin internet.</li>
+      <li><b>Disco</b> donde instalar. Se borra entero.</li>
+      <li><b>Tu cuenta</b>: usuario, contraseña (también para sudo) y nombre del equipo.</li>
+      <li><b>Gestor de arranque</b>: Limine (recomendado) o GRUB (para equipos antiguos).</li>
+      <li><b>Confirmar</b>: un resumen y la pregunta final. Después instala solo, en unos minutos.</li>
+    </ol>
+    <p>El sistema queda en <b>Btrfs</b> con compresión, subvolúmenes y <b>instantáneas con Snapper</b>, y swap comprimida en memoria (zram). Al terminar, retirá el pendrive y reiniciá.</p>
+
+    <h2 id="primeros-pasos">5. Primeros pasos</h2>
+    <ul>
+      <li><b>Actualizar:</b> cuando tengas internet, abrí una terminal (<kbd>SUPER</kbd> + <kbd>Enter</kbd>) y escribí <code>actualizar</code>.</li>
+      <li><b>Menú MaosPix</b> (<kbd>SUPER</kbd> + <kbd>ALT</kbd> + <kbd>Espacio</kbd>): temas, fondos, aplicaciones, capturas, utilidades, configuración y sistema. <kbd>Esc</kbd> vuelve al menú anterior.</li>
+      <li><b>Instalar apps:</b> desde el menú MaosPix, un catálogo con programas de los repositorios de Arch y de AUR (se instalan con yay). Para Flatpak, usá <b>Bazaar</b>, la tienda de Flathub que está en el dock.</li>
+      <li><b>Temas:</b> MaosPix, Paraguay, Itauguá y los temas de la comunidad de Omarchy; cada uno cambia colores, fondos e íconos.</li>
+      <li><b>Dock:</b> el botón del dock en la barra lo muestra u oculta.</li>
+      <li><b>Lista de atajos:</b> <kbd>SUPER</kbd> + <kbd>F1</kbd>.</li>
+    </ul>
+
+    <h2 id="atajos">6. Atajos de teclado</h2>
+    <p><kbd>SUPER</kbd> es la tecla de Windows.</p>
+    <div class="scroll"><table class="atajos"><thead><tr><th>Atajo</th><th>Acción</th></tr></thead><tbody><tr><td><kbd>SUPER + ALT + Espacio</kbd></td><td>Menú MaosPix</td></tr><tr><td><kbd>SUPER + F1</kbd></td><td>Esta lista de atajos</td></tr><tr><td><kbd>SUPER + Espacio</kbd></td><td>Aplicaciones</td></tr><tr><td><kbd>SUPER + Enter</kbd></td><td>Terminal (kitty)</td></tr><tr><td><kbd>SUPER + E</kbd></td><td>Archivos (Dolphin)</td></tr><tr><td><kbd>SUPER + W</kbd></td><td>Navegador</td></tr><tr><td><kbd>SUPER + T</kbd></td><td>Editor de texto</td></tr><tr><td><kbd>SUPER + C</kbd></td><td>Calculadora</td></tr><tr><td><kbd>SUPER + Q</kbd></td><td>Cerrar ventana</td></tr><tr><td><kbd>SUPER + Esc</kbd></td><td>Menú de apagado (apagar, reiniciar, bloquear…)</td></tr><tr><td><kbd>SUPER + SHIFT + Esc</kbd></td><td>Forzar cierre (clic en la ventana)</td></tr><tr><td><kbd>SUPER + F</kbd></td><td>Pantalla completa</td></tr><tr><td><kbd>SUPER + D</kbd></td><td>Maximizar</td></tr><tr><td><kbd>SUPER + SHIFT + Espacio</kbd></td><td>Ventana flotante / fija</td></tr><tr><td><kbd>SUPER + J</kbd></td><td>Cambiar división horizontal / vertical</td></tr><tr><td><kbd>SUPER + flechas</kbd></td><td>Mover el foco</td></tr><tr><td><kbd>SUPER + SHIFT + flechas</kbd></td><td>Mover la ventana</td></tr><tr><td><kbd>SUPER + Tab</kbd></td><td>Selector de ventanas</td></tr><tr><td><kbd>ALT + Tab</kbd></td><td>Siguiente ventana</td></tr><tr><td><kbd>SUPER + 1…0</kbd></td><td>Ir al espacio de trabajo 1–10</td></tr><tr><td><kbd>SUPER + SHIFT + 1…0</kbd></td><td>Mover la ventana a ese espacio (y seguirla)</td></tr><tr><td><kbd>SUPER + SHIFT + ALT + 1…0</kbd></td><td>Mover la ventana a ese espacio (sin seguirla)</td></tr><tr><td><kbd>SUPER + CTRL + ← / →</kbd></td><td>Espacio anterior / siguiente</td></tr><tr><td><kbd>SUPER + CTRL + ↓</kbd></td><td>Primer espacio vacío</td></tr><tr><td><kbd>SUPER + S</kbd></td><td>Mostrar / ocultar el espacio especial</td></tr><tr><td><kbd>SUPER + SHIFT + S</kbd></td><td>Mandar la ventana al espacio especial</td></tr><tr><td><kbd>SUPER + rueda del ratón</kbd></td><td>Cambiar de espacio</td></tr><tr><td><kbd>SUPER + clic izquierdo</kbd></td><td>Arrastrar ventana</td></tr><tr><td><kbd>SUPER + clic derecho</kbd></td><td>Redimensionar ventana</td></tr><tr><td><kbd>SUPER + + / -</kbd></td><td>Zoom</td></tr><tr><td><kbd>SUPER + V</kbd></td><td>Portapapeles</td></tr><tr><td><kbd>SUPER + .</kbd></td><td>Emojis</td></tr><tr><td><kbd>SUPER + A</kbd></td><td>Notificaciones</td></tr><tr><td><kbd>SUPER + X</kbd></td><td>Centro de control</td></tr><tr><td><kbd>SUPER + Z</kbd></td><td>Ajustes de Noctalia</td></tr><tr><td><kbd>SUPER + SHIFT + W</kbd></td><td>Elegir fondo (con vista previa)</td></tr><tr><td><kbd>SUPER + CTRL + Espacio</kbd></td><td>Siguiente fondo del tema</td></tr><tr><td><kbd>SUPER + CTRL + SHIFT + Espacio</kbd></td><td>Elegir tema (como Omarchy)</td></tr><tr><td><kbd>SUPER + ALT + W</kbd></td><td>Mostrar / ocultar reloj y tiempo del escritorio</td></tr><tr><td><kbd>SUPER + P</kbd></td><td>Selector de color</td></tr><tr><td><kbd>Impr Pant</kbd></td><td>Captura de una zona</td></tr><tr><td><kbd>SUPER + Impr Pant</kbd></td><td>Captura de pantalla completa</td></tr><tr><td><kbd>SHIFT + Impr Pant</kbd></td><td>Captura de una zona, guardada directo (sin editor)</td></tr><tr><td><kbd>SUPER + SHIFT + Impr Pant</kbd></td><td>Captura de pantalla completa, guardada directo</td></tr><tr><td><kbd>SUPER + L</kbd></td><td>Bloquear</td></tr><tr><td><kbd>SUPER + ALT + C</kbd></td><td>Menú de sesión (apagar, reiniciar…)</td></tr><tr><td><kbd>CTRL + SHIFT + Esc</kbd></td><td>Monitor del sistema (btop)</td></tr></tbody></table></div>
+
+    <h2 id="ayuda">7. Ayuda</h2>
+    <ul>
+      <li><b>Reportar un error o pedir ayuda:</b> <a href="https://github.com/maospy/Maospix-Rock-HyprNoct/issues">GitHub Issues</a>.</li>
+      <li><b>Correo:</b> <a href="mailto:maospix.linux@gmail.com">maospix.linux@gmail.com</a></li>
+      <li><b>Novedades de cada versión:</b> <a href="../novedades/">Novedades</a>.</li>
+      <li><b>Código fuente</b> (GPL-3.0): <a href="https://github.com/maospy/Maospix-Rock-HyprNoct">GitHub</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    MAOSPIX Project · maospy / maospytek · Paraguay ·
+    <a href="https://github.com/maospy?tab=repositories">github.com/maospy</a> ·
+    <a href="mailto:maospix.linux@gmail.com">maospix.linux@gmail.com</a><br>
+    No afiliado a Arch Linux, Debian, Hyprland, Noctalia, KDE, Niri ni System76.
+  </div>
+</footer>
+
+</body>
+</html>
