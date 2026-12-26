@@ -214,3 +214,12 @@ kbd { display: inline-block; padding: 1px 7px; border: 1px solid var(--line); bo
 .pasos-doc li { padding-left: 4px; }
 .version .fecha { color: var(--muted); margin-top: -4px; }
 .version h2 { color: var(--text); }
+
+/* ===== maospix.org/temas ===== */
+.titulo-temas { font: 700 clamp(32px, 5vw, 44px)/1.1 "Montserrat", sans-serif; margin: 0 0 10px; }
+.grid.temas { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+.tema img { width: 100%; height: auto; }
+.tema .btns { margin: 16px 0 0; }
+.tema .btn { padding: 9px 16px; font: 600 15px/1.4 system-ui, sans-serif; cursor: pointer; }
+.colores { display: flex; gap: 8px; margin-top: 14px; }
+.colores i { width: 24px; height: 24px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .25); }
